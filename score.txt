@@ -1,0 +1,20 @@
+================================
+       SNAKE GAME - SCORE
+================================
+
+Nama Pemain       : Aulia 
+Level Tertinggi   : 5
+Total Makanan     : 100
+Status Permainan  : Belum Dimulai
+
+================================
+          DATA SKOR
+================================
+
+Level 1 : 10 Makanan
+Level 2 : 15 Makanan
+Level 3 : 20 Makanan
+Level 4 : 25 Makanan
+Level 5 : 30 Makanan
+
+================================
